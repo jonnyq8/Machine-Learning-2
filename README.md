@@ -12,12 +12,17 @@ Coursework and guided labs for **CSCI 4052U – Machine Learning II** at Ontario
 | [Jonathan Forrester's lab3.ipynb](./Jonathan%20Forrester%27s%20lab3.ipynb) | Lab 3: run a pretrained single-shot object detector and examine its detections, localization, classification, confidence thresholds, and performance on small objects. |
 | [Jonathan_Forrester's_lab4.ipynb](./Jonathan_Forrester%27s_lab4.ipynb) | Lab 4: explore tokenization, masked language modeling, and encoder-transformer attention with BERT. |
 | [Jonathan_Forrester's_assignment2.ipynb](./Jonathan_Forrester%27s_assignment2.ipynb) | Assignment 2: fine-tune YOLOv3 on the African Wildlife dataset and evaluate the results. |
+| [Jonathan_Forrester_assignment3.ipynb](./Jonathan_Forrester_assignment3.ipynb) | Assignment 3: construct and train a convolutional variational autoencoder for MNIST, visualize the 2-D latent space, and decode generated samples. |
+| [Jonathan_Forrester_assignment3_bonus.ipynb](./Jonathan_Forrester_assignment3_bonus.ipynb) | Assignment 3 bonus: encode the MNIST test set, plot class centroids and latent-space paths, decode the path, and export an animated GIF. Run Assignment 3 first. |
 
 ## Getting started
 
 1. Open a notebook in [Google Colab](https://colab.research.google.com/) or a local Jupyter environment.
-2. Follow the setup instructions in that notebook, then run its cells from top to bottom.
-3. Complete the cells and written responses marked for you in the assignment or lab.
-4. Save the completed notebook with its outputs if you need to submit or review your work.
+2. Save a copy to your own Drive or workspace before making changes.
+3. Follow the setup instructions in the notebook, then run its cells from top to bottom.
+4. Complete the cells and written responses marked for you.
+5. Keep the visible outputs and save the completed notebook for submission or later review.
 
-The notebooks may install or download their own dependencies and datasets as part of their setup. For Assignment 2, use a GPU runtime; training is substantially slower without one. Check each notebook for its specific environment and submission instructions.
+The notebooks may install or download their own dependencies and datasets as part of their setup. GPU runtimes are recommended for training-heavy exercises, especially Assignment 2 and Assignment 3.
+
+Assignment 3 dependencies and helper files must remain available alongside the notebook. The bonus notebook reads `vae.pt`, so [Assignment 3](./Jonathan_Forrester_assignment3.ipynb) must be completed first and `vae.pt` must remain in the same directory.
