@@ -14,6 +14,17 @@ Coursework and guided labs for **CSCI 4052U – Machine Learning II** at Ontario
 | [Jonathan_Forrester's_assignment2.ipynb](./Jonathan_Forrester%27s_assignment2.ipynb) | Assignment 2: fine-tune YOLOv3 on the African Wildlife dataset and evaluate the results. |
 | [Jonathan_Forrester_assignment3.ipynb](./Jonathan_Forrester_assignment3.ipynb) | Assignment 3: construct and train a convolutional variational autoencoder for MNIST, visualize the 2-D latent space, and decode generated samples. |
 | [Jonathan_Forrester_assignment3_bonus.ipynb](./Jonathan_Forrester_assignment3_bonus.ipynb) | Assignment 3 bonus: encode the MNIST test set, plot class centroids and latent-space paths, decode the path, and export an animated GIF. Run Assignment 3 first. |
+| [Jonathan_Forrester_ML2_Final_project_complete.ipynb](./Jonathan_Forrester_ML2_Final_project_complete.ipynb) | ML2 Final Project: SummScribe, an end-to-end lecture and meeting audio transcription and summarization application. |
+
+## ML2 Final Project: SummScribe
+
+[SummScribe](./Jonathan_Forrester_ML2_Final_project_complete.ipynb) converts lecture or meeting audio into a readable transcript and a concise summary.
+
+- **Transcription:** OpenAI Whisper (`openai/whisper-small`) converts uploaded or recorded audio to text.
+- **Summarization:** Facebook BART (`facebook/bart-large-cnn`) summarizes the transcript, including long recordings split into chunks.
+- **Application:** A Gradio interface accepts uploaded audio and displays both the transcript and summary.
+- **Evaluation:** The project measures transcript accuracy with Word Error Rate (WER), summary quality with ROUGE-1, ROUGE-2, and ROUGE-L, and detects empty or repetitive Whisper output.
+- **Audio sources:** Supports uploaded audio files, recorded browser audio, and a sample dataset for testing.
 
 ## Getting started
 
