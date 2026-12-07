@@ -47,10 +47,11 @@ lecture or meeting audio into a readable transcript and a concise summary.
 - **Audio sources:** Supports uploaded audio files, recorded browser audio, and a sample dataset for testing.
 
 ### Project Video
-C:\Users\Jonathan\OneDrive\Ontario Tech University\ML2\Machine-Learning-2\SummScribe Project Video.mp4
-<video src="./SummScribe%20Project%20Video.mp4" controls width="720">
-  <a href="./SummScribe%20Project%20Video.mp4">Watch the SummScribe project video</a>
-</video>
+
+
+https://github.com/user-attachments/assets/34d34b65-1622-4a5e-8f5d-866f7b840e38
+
+
 
 The video is also available as a direct download: [SummScribe Project Video.mp4](./SummScribe%20Project%20Video.mp4).
 
