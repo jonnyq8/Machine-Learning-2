@@ -40,18 +40,16 @@ inside the final-project notebook.
 [SummScribe](./Jonathan_Forrester_ML2_Final_project_complete.ipynb) converts
 lecture or meeting audio into a readable transcript and a concise summary.
 
-- **Transcription:** OpenAI Whisper (`openai/whisper-small`) converts uploaded or recorded audio to text.
-- **Summarization:** Facebook BART (`facebook/bart-large-cnn`) summarizes the transcript, including long recordings split into chunks.
-- **Application:** A Gradio interface accepts uploaded audio and displays both the transcript and summary.
-- **Evaluation:** The project measures transcript accuracy with Word Error Rate (WER), summary quality with ROUGE-1, ROUGE-2, and ROUGE-L, and detects empty or repetitive Whisper output.
-- **Audio sources:** Supports uploaded audio files, recorded browser audio, and a sample dataset for testing.
+- **Transcription:** Whisper (`openai/whisper-small`) converts uploaded or recorded lecture and meeting audio to text.
+- **Summarization:** Facebook BART (`facebook/bart-large-cnn`) produces summaries, including summaries of long recordings split into chunks.
+- **LoRA adaptation:** The project adapts BART for dialogue summarization using the DialogSum dataset. Low-rank adapters are added to the attention query and value projections while the pretrained model remains frozen.
+- **Application:** A Gradio interface accepts uploaded or recorded audio and displays the transcript and summary.
+- **Evaluation:** The notebook measures transcript accuracy with Word Error Rate (WER), audio quality, and empty or repetitive Whisper output. Summary quality is evaluated with ROUGE-1, ROUGE-2, and ROUGE-L precision, recall, and F1 scores.
+- **Comparison:** The notebook includes baseline BART and BART with LoRA results for end-to-end testing.
 
 ### Project Video
 
-
 https://github.com/user-attachments/assets/34d34b65-1622-4a5e-8f5d-866f7b840e38
-
-
 
 The video is also available as a direct download: [SummScribe Project Video.mp4](./SummScribe%20Project%20Video.mp4).
 
