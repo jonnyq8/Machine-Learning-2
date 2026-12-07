@@ -21,7 +21,9 @@ inside the final-project notebook.
 
 | Notebook | Topic |
 |---|---|
-| [Lab 3](./Jonathan%20Forrester%27s%20lab3.ipynb) | Pretrained single-shot object detection, confidence thresholds, localization, classification, and small-object performance. |
+| [Lab 1](./Jonathan_Forrester_lab1.ipynb) | Shallow ReLU networks, likelihood-based losses, train/test error, and bias, variance, and noise decomposition. |
+| [Lab 2](./Jonathan_Forrester_lab2.ipynb) | ConvNet depth, optimization degradation, residual/skip connections, and batch normalization. |
+| [Lab 3](./Jonathan_Forrester_lab3.ipynb) | Pretrained single-shot object detection, confidence thresholds, localization, classification, and small-object performance. |
 | [Lab 4](./Jonathan_Forrester%27s_lab4.ipynb) | Tokenization, masked language modeling, and encoder-transformer attention with BERT. |
 
 ### Assignments
