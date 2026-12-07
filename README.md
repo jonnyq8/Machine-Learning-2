@@ -44,6 +44,14 @@ lecture or meeting audio into a readable transcript and a concise summary.
 - **Evaluation:** The project measures transcript accuracy with Word Error Rate (WER), summary quality with ROUGE-1, ROUGE-2, and ROUGE-L, and detects empty or repetitive Whisper output.
 - **Audio sources:** Supports uploaded audio files, recorded browser audio, and a sample dataset for testing.
 
+### Project Video
+
+<video src="./SummScribe%20Project%20Video.mp4" controls width="720">
+  <a href="./SummScribe%20Project%20Video.mp4">Watch the SummScribe project video</a>
+</video>
+
+The video is also available as a direct download: [SummScribe Project Video.mp4](./SummScribe%20Project%20Video.mp4).
+
 ## Getting Started
 
 ### Google Colab
